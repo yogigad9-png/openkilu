@@ -1,0 +1,12 @@
+Product: OpenKILU
+Assistant: KILU
+Publisher: OpenKILU Team
+Author: Sumit Gadwal
+Version: 7.1.0
+Build date: 2026-12-18T06:04:19Z
+File: OpenKILU-Setup.exe
+Size: 240400305 bytes (229.3 MiB)
+SHA-256: b0b45e0286c4bfdd6ed99b114e0bdea830ec9a0a6f2e9ba02da769a19a9c1ac1
+Supported Windows: Windows 10 (1809+) and Windows 11, 64-bit
+Install requirements: no Python, Node.js or developer tools; administrator approval for Program Files
+Repository: https://github.com/yogigad9-png/openkilu (private)
